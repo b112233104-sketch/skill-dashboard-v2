@@ -11,7 +11,7 @@
 window.DASHBOARD_DATA = {
   profile: {
     name: "angel",
-    lang: "abc"
+    lang: "go"
   },
   sections: [
     {
